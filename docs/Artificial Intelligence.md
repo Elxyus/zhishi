@@ -1,0 +1,30 @@
+- Gemini - Gemini 4 Hydrogen
+- Claude - Sonnet 4.5 (mid-tier), Opus 4.5 (high-tier)
+	- Mythos: their most powerful model that they fear might be too powerful & dangerous for public.
+	- Claude Fable 5.2 is Anthropic's flagship reasoning model built for heavy technical work, multi-day agentic coding, and long-horizon tasks—it is essentially the publicly accessible version of Mythos 5.2, featuring the same underlying architecture but with standard consumer safety guardrails.
+- ChatGPT - GPT-6
+- chat.z.ai - GLM
+- [NVIDIA NIM](https://build.nvidia.com/) - Kimi 2.6, GLM-5.1, DeepSeek v4 Pro, Qwen, Gemma, Mistral, Minimax etc
+- DeepSeek
+- Grok
+- Copilot by Microsoft - GPT-5
+- Qwen by Alibaba
+- Kimi 2.6
+- Duck.ai - GPT-5, Llama 4, Haiku 4.5, Mistral Small 3
+- MiniMax
+- Mistral
+- playground.allenai.org
+- Lumo (Proton)
+- Meta AI
+	- Muse Spark
+- Poe.com - multiple popular models.
+- [Perchance AI Chat](https://perchance.org/)  
+- deepai.org  
+- notrack.ai  
+- easemate.ai  
+## Search
+- Perplexity AI
+- exa.ai/search
+- Ask Brave
+- iAsk.ai
+- Felo.ai
