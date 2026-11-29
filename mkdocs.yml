@@ -1,4 +1,8 @@
-site_name: My Notes
+site_name: Zhishi
 site_url: https://elxyus.github.io/zhishi
 theme:
   name: material
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: indigo
