@@ -1,0 +1,6 @@
+- The Verge
+- Ars Technica
+- WIRED
+- TechCrunch
+- gHacks
+- ZDNET
