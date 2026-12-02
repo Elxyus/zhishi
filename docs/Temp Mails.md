@@ -1,0 +1,14 @@
+Not recommended to use for any personal, pvt or imp purpose!
+- ⭐Mail.tm |  EmailOnDeck | Inboxes.com | [Kuku](https://m.kuku.lu/)
+- ⭐ [SmailPro](https://smailpro.com/temporary-email) - Gmail & Outlook • 20+ Domains
+- Generator.email | email-fake.com | tempm.com
+- [Guerrilla Mail](https://www.guerrillamail.com/) | [SharkLasers](https://sharklasers.com) | cs.email
+- disposablemail.com
+- temp-mail.io
+- [Internxt Temp Email](https://internxt.com/temporary-email)
+- **Temp GMails** zemail.me ; emailnator.com 
+- **Edu Emails** [tempmail.edu.kg](https://tempmail.edu.kg/en) ; totallylegit.edu.pl
+- yopmail.com | burner.kiwi
+- temporary-mail.net
+- mohmal.com | moakt.com
+- yopmail.com

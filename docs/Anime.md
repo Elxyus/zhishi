@@ -1,4 +1,3 @@
-## Anime
 - miruro.to
 - anikototv.to
 - animepahe.com
