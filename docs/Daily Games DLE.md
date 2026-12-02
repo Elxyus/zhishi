@@ -1,0 +1,11 @@
+- Wordle
+- Krillion
+- Wonderhop.io
+- Semantle
+- Fermi.gg
+- Daily Orbs
+- Dialed.gg
+- Vexle.org
+- Freehand.fun
+- globle-game.com
+- mysterychart.net
